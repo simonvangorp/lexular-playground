@@ -1,0 +1,2103 @@
+{
+    "id": "e59ead18-4e54-40c7-9e00-67df8a9fe9e4",
+    "type": "category_set",
+    "name": "Versie_202605_V2",
+    "description": "test environment",
+    "status": "production",
+    "created_by": "philip.gadisseur@vanbreda.be",
+    "created_at": "2026-05-08T07:59:27.936973Z",
+    "last_edited_by": "simon@lexular.com",
+    "last_edited_at": "2026-06-01T20:13:30.645487Z",
+    "last_trained_at": null,
+    "metrics": null,
+    "audit_log": [
+        {
+            "timestamp": "2026-05-08T07:59:28.034565Z",
+            "user": "michael@lexular.com",
+            "action": "created"
+        },
+        {
+            "timestamp": "2026-05-11T07:59:28.034565Z",
+            "user": "simon@lexular.com",
+            "action": "saved"
+        },
+        {
+            "timestamp": "2026-05-12T19:08:31.733718Z",
+            "user": "simon@lexular.com",
+            "action": "status changed to production"
+        },
+        {
+            "timestamp": "2026-06-01T19:31:25.912780Z",
+            "user": "simon@lexular.com",
+            "action": "saved"
+        },
+        {
+            "timestamp": "2026-06-01T19:32:33.157946Z",
+            "user": "simon@lexular.com",
+            "action": "name updated; description updated"
+        },
+        {
+            "timestamp": "2026-06-01T19:43:25.904675Z",
+            "user": "simon@lexular.com",
+            "action": "saved"
+        },
+        {
+            "timestamp": "2026-06-01T20:13:30.645504Z",
+            "user": "simon@lexular.com",
+            "action": "saved"
+        }
+    ],
+    "categories": [
+        {
+            "id": "folder-eeb42ece-ef4c-4ff0-b552-e5e5bf94ae3d",
+            "parent_id": null,
+            "display_code": "2",
+            "name": "Hospitalisatie",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "folder-630a2cad-ec50-4c0d-9d40-109b1920344d",
+            "parent_id": "folder-eeb42ece-ef4c-4ff0-b552-e5e5bf94ae3d",
+            "display_code": "2.1",
+            "name": "Aangifte",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "folder-69d26966-573b-4f1f-87a5-bd60a6b6f089",
+            "parent_id": "folder-630a2cad-ec50-4c0d-9d40-109b1920344d",
+            "display_code": "2.1.1",
+            "name": "Algemeen",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-a663eeb8-2432-4796-8b9f-51c86d5e5e77",
+            "parent_id": "folder-69d26966-573b-4f1f-87a5-bd60a6b6f089",
+            "display_code": "2.1.1.1",
+            "name": "Aangifte indienen",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": "2.1.6",
+            "backend_template": null,
+            "templates": {
+                "nl": "<p><strong>Geef uw (dag)hospitalisatie door via onze digitale kanalen</strong></p><p><br></p><p>U meldt uw hospitalisatie via onze digitale kanalen: de app of het portaal.</p><p><br></p><p><strong>Rechtstreekse betaling van de ziekenhuisfactuur </strong></p><p><br></p><p>Als uw opname tijdig kan aanvaard worden en de verzekeringspolis dit voorziet, kunnen Vanbreda en het ziekenhuis de derdebetalersregeling Medi-Link activeren. Na aanvaarding van de aangifte ontvangt u uw Medi-Link nummer dat u bij het ziekenhuis laat koppelen. Dit nummer kan u ook altijd terugvinden in de App. Opgelet, u moet eerst aangifte doen om dit te kunnen gebruiken.</p><p><br></p><p>Is Medi-Link niet mogelijk?</p><p>Dan ontvangt u de hospitalisatiefactuur van het ziekenhuis zelf en betaalt u die zelf. Na aanvaarding van uw opname kan u de factuur naar ons opsturen voor terugbetaling op uw rekeningnummer.</p><p><br></p><p>Wij houden u steeds op de hoogte van de verdere stappen na verwerking van uw aangifte hospitalisatie.</p><p>Als u ingelogd bent in de app of het portaal, kan u dit ook zelf opvolgen.</p><p><br></p><p><strong>Belangrijke informatie</strong></p><p><br></p><ul><li><strong>Lukt het niet meteen om in te loggen via de app of het portaal? Of doet u aangifte voor een derde persoon? Dan kan u dit altijd doen zonder een profiel aan te maken via app.vanbreda.be. Klik rechts op de pagina, onder de hoofding 'Ga anoniem verder', op 'Hospitalisatie aangeven'. </strong></li></ul><p><br></p><ul><li>U moet voor iedere (dag)hospitalisatie een aparte aangifte indienen. Zelfs wanneer deze aan elkaar gelinkt zijn.</li></ul><p><br></p><ul><li>Op basis van de aangifte zal uw opname beoordeeld worden volgens de voorwaarden van uw polis. Wij houden u dan steeds snel op de hoogte. Als onze adviserende arts bijkomende informatie nodig heeft bevestigen wij dit zo snel mogelijk.</li></ul><p><br></p><ul><li>Een verblijf in een rust- of verzorgingstehuis of in een hersteloord is niet gedekt. De hospitalisatie moet steeds doorgaan in een instelling die als ziekenhuis erkend is. Voor revalidatie in een erkend ziekenhuis bezorgt u ons wel een aparte aangifte via de digitale kanalen. Bent u niet zeker of de instelling een ziekenhuis is? Dit kan u steeds bij hen navragen.</li></ul><p><br></p><ul><li>Ambulante onderzoeken en behandelingen in het ziekenhuis of een ambulant bezoek op de spoeddienst is niet gedekt als hospitalisatie. Dit zijn ambulante kosten. U moet hiervoor geen aangifte doen. U vraagt best even na bij het ziekenhuis of er sprake zal zijn van een (dag)hospitalisatie.</li></ul><p><br></p><ul><li>Is er een vrijstelling? Welke kosten zijn gedekt? Voorziet de polis een terugbetaling voor ambulante kosten in verband met uw opname? Vraag alvast uw polisvoorwaarden op via uw app of op het portaal app.vanbreda.be/support.</li></ul>",
+                "fr": "<p><strong>Déclarez votre hospitalisation (de jour) digitalement</strong></p><p><br></p><p>Vous déclarez votre hospitalisation via nos canaux digitaux : l'application ou le portail.</p><p><br></p><p><strong>Paiement direct de la facture d'hospitalisation</strong></p><p><br></p><p>Si votre admission peut être acceptée à temps et que votre police d'assurance le prévoit, Vanbreda et l'hôpital peuvent activer le système de tiers payant Medi-Link. Après acceptation de la déclaration, vous recevrez votre numéro Medi-Link que vous devez faire enregistrer par l'hôpital. Ce numéro est également disponible dans l'application. Attention, vous devez d'abord effectuer la déclaration pour pouvoir l'utiliser.</p><p><br></p><p>Si Medi-Link n'est pas possible, vous recevrez la facture d'hospitalisation directement de l'hôpital et vous devrez la payer vous-même. Après acceptation de votre hospitalisation, vous pouvez alors nous envoyer la facture pour remboursement sur votre compte bancaire.</p><p><br></p><p>Nous vous informons rapidement des étapes suivantes après le traitement de votre déclaration d'hospitalisation. Si vous êtes connecté à l'application ou au portail, vous pouvez également suivre cela vous-même.</p><p><br></p><p><strong>Informations importantes</strong></p><p><br></p><ul><li><strong>Vous ne parvenez pas à vous connecter via l'application ou le portail ? Ou vous faites une déclaration pour une autre personne ? Vous pouvez toujours le faire sans créer un profil via https://app.vanbreda.be, continuez anonymement (à droite de la page), cliquez sur \"déclarer une hospitalisation\".</strong></li></ul><p><br></p><ul><li>Vous devez soumettre une déclaration pour chaque hospitalisation (de jour), même si elles sont liées.</li></ul><p><br></p><ul><li>Suite à la déclaration, votre admission sera évaluée selon les conditions de votre police. Nous vous tiendrons rapidement informé. Si notre médecin-conseil a besoin d'informations complémentaires, nous vous le confirmerons dès que possible.</li></ul><p><br></p><ul><li>Un séjour dans une maison de repos ou de soins ou dans un centre de convalescence n'est pas couvert. L'hospitalisation doit toujours avoir lieu dans un établissement reconnu en tant qu'hôpital. Pour une revalidation dans un hôpital reconnu, vous devez également nous envoyer une déclaration séparée via les canaux digitaux. Vous n'êtes pas sûr que l'établissement soit un hôpital ? Vous pouvez toujours le leur demander.</li></ul><p><br></p><ul><li>Les examens et traitements ambulatoires à l'hôpital ou une visite ambulatoire aux urgences ne sont pas couverts en tant qu'hospitalisation (de jour). Ce sont des frais ambulatoires. Vous ne devez pas faire de déclaration pour cela. Contactez l'hôpital pour savoir si une hospitalisation de jour aura lieu ou s'il s'agit de soins en ambulatoire.</li></ul><p><br></p><ul><li>Y a-t-il une franchise ? Quels frais sont couverts ? La police prévoit-elle un remboursement des frais ambulatoires liés à votre admission ? Consultez les conditions de votre police via votre application ou sur le portail app.vanbreda.be/support.</li></ul>",
+                "en": "<p><strong>Report your (day) hospitalisation via our digital channels</strong></p><p><br></p><p>You report your hospitalisation via our digital channels: the app or the portal.</p><p><br></p><p><strong>Direct payment of the hospital invoice</strong></p><p><br></p><p>If your admission can be accepted in time and your insurance policy allows it, Vanbreda and the hospital can activate the Medi-Link third-party payment system. After acceptance of the declaration, you will receive your Medi-Link number, which you should have linked at the hospital. This number can also be found in the app. Important, you must first submit the declaration to use it.</p><p><br></p><p>If Medi-Link is not possible, you will receive the hospital invoice directly from the hospital and pay it yourself. After your admission is accepted, you can then send the invoice to us for reimbursement to your account number.</p><p><br></p><p>We will always keep you promptly informed of the next steps after processing your hospitalisation declaration. If you are logged into the app or portal, you can also track this yourself.</p><p><br></p><p><strong>Important information</strong></p><p><br></p><ul><li><strong>Trouble logging in via the app or portal? Or are you declaring a hospitalisation for someone else? You can always do this without creating a profile via app.vanbreda.be, continue anonymously (right side of the page), click on \"declare hospitalisation\".</strong></li></ul><p><br></p><ul><li>You must submit a separate declaration for each (day) hospitalisation, even if they are linked.</li></ul><p><br></p><ul><li>Based on the declaration, your admission will be assessed according to the terms and conditions of your policy. We will keep you promptly informed. If our advising doctor needs additional information, we will confirm this as soon as possible.</li></ul><p><br></p><ul><li>A stay in a rest or care home or a convalescence center is not covered. A hospitalisation must always take place in an institution recognized as a hospital. For rehabilitation in a recognized hospital, you must submit a separate declaration via the digital channels. If you are not sure whether the institution is a hospital, you can always ask them.</li></ul><p><br></p><ul><li>Outpatient examinations and treatments in the hospital or an outpatient visit to the emergency room are not covered as hospitalisation. These are outpatient costs. You do not need to submit a declaration for this. Ask your hospital about this.</li></ul><p><br></p><ul><li>Is there a deductible? Which costs are covered? Does the policy provide reimbursement for outpatient costs related to your admission? Request your policy conditions via your app or on the portal app.vanbreda.be/support.</li></ul>"
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-8ba85bdf-430e-4610-b946-8ac2393dba0f",
+            "parent_id": "folder-630a2cad-ec50-4c0d-9d40-109b1920344d",
+            "display_code": "2.1.2",
+            "name": "Aangifte wijzigen",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-0882c2ed-a07b-4795-9951-071db7c937ad",
+            "parent_id": "folder-8ba85bdf-430e-4610-b946-8ac2393dba0f",
+            "display_code": "2.1.2.1",
+            "name": "Ziekenhuis",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "<p>Wij hebben genoteerd dat er een fout is geslopen in de registratie van uw aangifte.</p><p>Om dit recht te zetten, doet u opnieuw aangifte (andere persoon, ander ziekenhuis...). Dit kan via onze digitale kanalen: de app of het portaal. U kan dit meteen doen. U ontvangt dan een nieuwe bevestiging.</p><p>U zal de foutieve opname wel blijven zien via onze digitale kanalen, maar u mag dit negeren.</p>",
+                "fr": "<p>Nous avons noté que l'hospitalisation a été enregistrée au nom de la mauvaise personne.</p><p>Pour enregistrer l'hospitalisation pour la personne correcte, vous faites une nouvelle déclaration par nos canaux digitaux: l'app ou le portail. Vous pouvez le faire dès maintenant. Vous recevrez alors une nouvelle confirmation.</p><p>Vous verrez toujours l'admission erronée via nos canaux numériques, mais vous pouvez l'ignorer.</p>",
+                "en": "<p>We have noted that the hospitalization has been cancelled or the admission date has been changed.</p><p>To register a possible new admission (new date), you need to submit a new declaration. This can be done via our digital channels: the app or the portal. You can do this immediately if you already know the new date. You will then receive a new confirmation.</p><p>If there is no new date, you do not need to do anything. You will still see the cancelled admission via our digital channels, but you may ignore it.</p>"
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-e3f29ba3-2214-4611-a430-a5a68a28ee1f",
+            "parent_id": "folder-8ba85bdf-430e-4610-b946-8ac2393dba0f",
+            "display_code": "2.1.2.2",
+            "name": "Kamerkeuze",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "<p>Uw keuze voor een kamertype noteren wij informatief. Voor de berekening van de terugbetaling baseren wij ons steeds op het kamertype dat het ziekenhuis factureert. Wij kijken dit na bij ontvangst van uw hospitalisatiefactuur.</p><p><br></p><ul><li><strong>Belangrijk: </strong>Als u een éénpersoonskamer neemt, kunnen het ziekenhuis en de artsen supplementen aanrekenen voor het verblijf en de honoraria. Wij raden u aan om rechtstreeks contact op te nemen met het ziekenhuis voor verdere toelichting over uw kamerkeuze en de bijhorende kosten.</li></ul>",
+                "fr": "<p>Nous notons votre choix de type de chambre à titre purement informatif. Pour le remboursement, nous nous basons toujours sur le type de chambre effectivement facturé par l'hôpital lors de la réception de votre facture d'hospitalisation.</p><p><br></p><ul><li><strong>Important : </strong>Si vous optez pour une chambre individuelle, l'hôpital et les médecins peuvent facturer des suppléments pour le séjour et les honoraires. Nous vous conseillons de contacter directement l'hôpital pour obtenir des explications supplémentaires concernant votre choix de chambre et les frais associés.</li></ul>",
+                "en": "<p>Your choice concerning a room type is noted for informational purposes only. For reimbursement, we always base ourselves on the room type that is actually invoiced by the hospital upon receipt of your hospitalization invoice.</p><p><br></p><ul><li><strong>Important: </strong>If you choose a single room, the hospital and doctors may charge additional fees for the stay and medical fees. We recommend contacting the hospital directly for further information regarding your room choice and the associated costs.</li></ul>"
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-f3769033-f308-4dcf-a3d5-5d2878ef7d26",
+            "parent_id": "folder-8ba85bdf-430e-4610-b946-8ac2393dba0f",
+            "display_code": "2.1.2.3",
+            "name": "Opnamedatum",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "<p>Wij hebben genoteerd dat de hospitalisatie geannuleerd is of de opnamedatum veranderd is.</p><p><br></p><p><strong>Doe zeker aangifte van je opname met de nieuwe opnamedatum.</strong></p><p><br></p><ul><li>Om een eventuele nieuwe opname te registreren (nieuwe datum), doet u opnieuw aangifte. Dit kan via onze digitale kanalen: de app of het portaal. U kan dit meteen doen als u de nieuwe datum al kent. U ontvangt dan een nieuwe bevestiging.</li><li>Als er geen nieuwe datum is, moet u niets meer doen. U zal de geannuleerde opname wel blijven zien via onze digitale kanalen maar u mag dit negeren.</li></ul>",
+                "fr": "<p>Nous avons noté que votre admission est annulée ou que la date a été reportée.</p><p><br></p><p><strong>N'oubliez pas de déclarer à nouveau votre admission avec une nouvelle date.</strong></p><p><br></p><ul><li>Pour enregistrer une éventuelle nouvelle hospitalisation (nouvelle date), vous faites une nouvelle déclaration par nos canaux digitaux : l'app ou le portail. Vous pouvez le faire dès maintenant si vous connaissez déjà la nouvelle date. Vous recevrez alors une nouvelle confirmation.</li><li>S'il n'y a pas de nouvelle date, vous ne devez rien faire. Vous verrez toujours l'admission annulée via nos canaux numériques, mais vous pouvez l'ignorer.</li></ul>",
+                "en": "<p>We have noted that the hospitalization has been cancelled or the admission date has been changed.</p><p><br></p><p><strong>Please make sure to declare your admission with the new admission date.</strong></p><p><br></p><ul><li>To register a possible new admission (new date), you need to submit a new declaration. This can be done via our digital channels: the app or the portal. You can do this immediately if you already know the new date. You will then receive a new confirmation.</li><li>If there is no new date, you don't need to do anything. You will still see the cancelled admission via our digital channels, but you can ignore it.</li></ul>"
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-e0221a8e-75a0-4a8c-9636-c5ad35f553bd",
+            "parent_id": "folder-8ba85bdf-430e-4610-b946-8ac2393dba0f",
+            "display_code": "2.1.2.5",
+            "name": "Andere wijziging",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": "2.1.1",
+            "backend_template": null,
+            "templates": {
+                "nl": "<p>Wij hebben genoteerd dat er een fout is geslopen in de registratie van uw aangifte.</p><p>Om dit recht te zetten, doet u opnieuw aangifte (andere persoon, ander ziekenhuis...). Dit kan via onze digitale kanalen: de app of het portaal. U kan dit meteen doen. U ontvangt dan een nieuwe bevestiging.</p><p>U zal de foutieve opname wel blijven zien via onze digitale kanalen, maar u mag dit negeren.</p>",
+                "fr": "<p>Nous avons noté que l'hospitalisation a été enregistrée au nom de la mauvaise personne.</p><p>Pour enregistrer l'hospitalisation pour la personne correcte, vous faites une nouvelle déclaration par nos canaux digitaux: l'app ou le portail. Vous pouvez le faire dès maintenant. Vous recevrez alors une nouvelle confirmation.</p><p>Vous verrez toujours l'admission erronée via nos canaux numériques, mais vous pouvez l'ignorer.</p>",
+                "en": "<p>We have noted that the hospitalization has been cancelled or the admission date has been changed.</p><p>To register a possible new admission (new date), you need to submit a new declaration. This can be done via our digital channels: the app or the portal. You can do this immediately if you already know the new date. You will then receive a new confirmation.</p><p>If there is no new date, you do not need to do anything. You will still see the cancelled admission via our digital channels, but you may ignore it.</p>"
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-0fa11c0c-ef90-4029-887b-0f4d07e5cf97",
+            "parent_id": "folder-8ba85bdf-430e-4610-b946-8ac2393dba0f",
+            "display_code": "2.1.2.4",
+            "name": "Verblijfsduur",
+            "description": null,
+            "display_order": 4,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "<p>Voor het vervolledigen van uw aangifte met betrekking tot een dagopname of een hospitalisatie met overnachting, kijken we naar de definitieve hospitalisatiefactuur.</p><p><br></p><p>Wij zullen, indien nodig, op dat moment de gegevens aanpassen. U hoeft hiervoor geen contact met ons op te nemen.</p>",
+                "fr": "<p>Pour compléter votre déclaration par rapport à une hospitalisation de jour ou une hospitalisation avec nuitée, nous nous basons sur la facture d'hospitalisation définitive.</p><p><br></p><p>Nous adapterons les données à ce moment-là si nécessaire. Il n'est pas nécessaire de nous contacter à ce sujet.</p>",
+                "en": "<p>To complete your declaration regarding a day admission or an overnight hospitalization, we will refer to the final hospital invoice.</p><p><br></p><p>We will update the information at that time if needed. You do not need to contact us about this.</p>"
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-fd8a0eda-96d0-42ba-84d4-bfb6aa47f3d3",
+            "parent_id": "folder-eeb42ece-ef4c-4ff0-b552-e5e5bf94ae3d",
+            "display_code": "2.2",
+            "name": "Overige",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-7b2c6a82-ce5b-468e-a232-46b77833edc9",
+            "parent_id": "folder-fd8a0eda-96d0-42ba-84d4-bfb6aa47f3d3",
+            "display_code": "2.2.1",
+            "name": "Fysieke Kaart",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": "2.1.5",
+            "backend_template": null,
+            "templates": {
+                "nl": "<p>Wij kunnen u geen fysieke kaarten bezorgen. De kaarten zijn steeds digitaal beschikbaar via onze app of via het webportaal. Van zodra u bent ingelogd, ziet u op het homescreen de kaarten en diensten die beschikbaar zijn voor u en uw gezinsleden. U kan tussen de verschillende kaarten swipen.</p><p><br></p><p>Belangrijk (afhankelijk van uw aansluitingen / waarborgen en welke kaarten voor u van toepassing zijn):</p><p><br></p><p><strong>De Medi-Link kaart is gelinkt aan uw hospitalisaties </strong></p><p><br></p><ul><li>U moet altijd de hospitalisatie eerst aangeven bij ons.</li></ul><p><br></p><ul><li>De Medi-Link kaart herneemt uw Medi-Link nummer. U kan dit nummer niet gebruiken zonder vooraf uw hospitalisatie aan ons aan te geven. De aangifte doet u via de App of het portaal.</li></ul><p><br></p><ul><li>Lukt het niet meteen om in te loggen via de app of via het portaal? Of doet u aangifte voor een derde persoon? Dan kan u de aangifte hospitalisatie altijd doen zonder een profiel aan te maken via app.vanbreda.be. Klik rechts op de pagina, onder de hoofding 'Ga anoniem verder', op 'Hospitalisatie aangeven'. Wij bevestigen het Medi-Link nummer ook steeds via mail na verwerking van uw hospitalisatie.</li></ul><p><br></p><p><strong>Via uw AssurPharma kaarten kan uw apotheker rechtstreeks en digitaal de kosten voor medicatie naar ons opsturen. </strong></p><p><br></p><ul><li>Hiervoor scant uw apotheker de kaart via uw smartphone.</li></ul><p><br></p><ul><li>Heeft u geen smartphone? AssurPharma is een digitale service. U kan de code ook via mail ontvangen als u uw mailadres registreert voor verdere communicatie met ons via https://app.vanbreda.be/contact-forms/become-digital.</li></ul><p><br></p><p><strong>Eventuele andere kaarten </strong></p><p><br></p><ul><li>Deze ziet u ook op het homescreen.</li></ul>",
+                "fr": "<p>Nous ne pouvons pas vous envoyer de cartes physiques. Les cartes sont toujours disponibles digitalement via notre application ou le portail web. Une fois connecté(e), vous verrez sur l'écran d'accueil les cartes et services disponibles pour vous et les membres de votre famille. Vous pouvez faire défiler les différentes cartes.</p><p><br></p><p>Important (selon vos affiliations / les garanties souscrites et les cartes disponibles pour vous):</p><p><br></p><p><strong>La carte Medi-Link est liée à vos hospitalisations.</strong></p><p><br></p><ul><li>Vous devez toujours déclarer l'hospitalisation auprès de nous en premier.</li><li>La carte Medi-Link reprend votre numéro Medi-Link. Vous ne pouvez pas utiliser ce numéro sans avoir préalablement déclaré votre hospitalisation. La déclaration se fait via l'application ou le portail.</li></ul><p><br></p><ul><li>Vous avez des difficultés à vous connecter via l'application ou le portail ? Ou vous déclarez une hospitalisation pour une autre personne ? Vous pouvez toujours faire la déclaration sans créer un profil via https://app.vanbreda.be, continuez en mode anonyme (à droite de la page), cliquez sur \"Déclarer une hospitalisation\". Nous confirmons toujours le numéro Medi-Link par e-mail après le traitement de votre hospitalisation.</li></ul><p><br></p><p><strong>Grâce à vos cartes AssurPharma, votre pharmacien peut envoyer directement et digitalement les frais de médicaments.</strong></p><p><br></p><ul><li>Pour cela, votre pharmacien scanne la carte via votre smartphone.</li></ul><p><br></p><ul><li>Vous n'avez pas de smartphone ? AssurPharma est un service digital. Vous pouvez également recevoir le code en enregistrant votre adresse e-mail pour toute communication ultérieure via https://app.vanbreda.be/contact-forms/become-digital.</li></ul><p><br></p><p><strong>Autres cartes éventuelles en fonction de vos affiliations / extra garanties</strong></p><p><br></p><ul><li>Vous pouvez les consulter sur l'écran d'accueil.</li></ul>",
+                "en": "<p>We cannot provide you with physical cards. The cards are always available digitally via our app or web portal. Once you are logged in, you will see the cards and services available to you and your family members on the home screen. You can swipe through the different cards.</p><p><br></p><p>Important (depending on your affiliations / guarantees and which cards apply to you)</p><p><br></p><p><strong>The Medi-Link card is linked to your hospitalizations.</strong></p><p><br></p><ul><li>You must always report the hospitalization to us first. The Medi-Link card includes your Medi-Link number. You cannot use this number without first reporting your hospitalization to us. You can report it via the app or the portal.</li></ul><p><br></p><ul><li>Are you having trouble logging in via the app or portal, or are you reporting a hospitalisation for someone else? You can always report a hospitalization without creating a profile via https://app.vanbreda.be, continue anonymously (right side of the page), and click on \"Report hospitalisation\". We will always confirm your Medi-Link number by email after processing your hospitalisation.</li></ul><p><br></p><p><strong>Via your AssurPharma cards, your pharmacist can send medication costs directly and digitally to us.</strong></p><p><br></p><ul><li>To do this, your pharmacist scans the card using your smartphone.</li></ul><p><br></p><ul><li>Don't have a smartphone? AssurPharma is a digital service. You can also receive the code by registering your email address for further communication with us via https://app.vanbreda.be/contact-forms/become-digital.</li></ul><p><br></p><p><strong>Other cards </strong></p><p><br></p><ul><li>You can find them on your home screen.</li></ul>"
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-a2305353-fa3d-4d4d-a643-2d912a293a0c",
+            "parent_id": null,
+            "display_code": "1",
+            "name": "Verzekerde en polisbeheer",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "folder-27ed83fc-9372-4d6a-803a-adcc2fd66221",
+            "parent_id": null,
+            "display_code": "3",
+            "name": "Terugbetalingsvoorwaarden",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "folder-9c8eebca-d622-4797-95ba-4f2b55a419e5",
+            "parent_id": "folder-27ed83fc-9372-4d6a-803a-adcc2fd66221",
+            "display_code": "3.1",
+            "name": "Hospitalisatie",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-61fb94f1-e85d-4619-b3e1-5cb6171319a1",
+            "parent_id": "folder-9c8eebca-d622-4797-95ba-4f2b55a419e5",
+            "display_code": "3.1.1",
+            "name": "Samenvatting",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": "summary",
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-df797c62-f53f-44e8-8ddc-4ea16f64cc26",
+            "parent_id": "folder-9c8eebca-d622-4797-95ba-4f2b55a419e5",
+            "display_code": "3.1.2",
+            "name": "Algemene voorwaarden",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": "3.1.1",
+            "backend_template": "general_room",
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-726acba0-ec80-4004-8318-e5abd589f0d2",
+            "parent_id": "folder-9c8eebca-d622-4797-95ba-4f2b55a419e5",
+            "display_code": "3.1.3",
+            "name": "Bevalling",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": "3.1.5",
+            "backend_template": "pregnancy",
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-0a315a2c-b432-4753-a82e-3373435a8fb9",
+            "parent_id": null,
+            "display_code": "6",
+            "name": "Digitaal",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "folder-0cc018f7-11e6-4ad1-9ee1-e9a5c43f2941",
+            "parent_id": "folder-0a315a2c-b432-4753-a82e-3373435a8fb9",
+            "display_code": "6.2",
+            "name": "Communicatie",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-6fdf187d-1cb9-4584-a985-7c6fe0c1c658",
+            "parent_id": "folder-0cc018f7-11e6-4ad1-9ee1-e9a5c43f2941",
+            "display_code": "6.2.2",
+            "name": "Documenten opladen",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": "2.2.1",
+            "backend_template": null,
+            "templates": {
+                "nl": "<p>U kan uw documenten aan ons bezorgen via de app of via het portaal (via uw persoonlijke login of anoniem via app.vanbreda.be).</p><p><br></p><p><strong>Kosten indienen of een hospitalisatie aangeven</strong></p><p><br></p><p>Om een aangifte hospitalisatie of kosten aan ons te bezorgen gebruikt u best de snelknoppen op het homescreen. Dit kan ingelogd of anoniem.</p><p><br></p><p><strong>Andere documenten </strong></p><p><br></p><p>Hebben we andere bijkomende documenten, attesten of een medisch verslag gevraagd?</p><p><br></p><p>Voor andere documenten gaat u naar app.vanbreda.be/support (in de app: via de knop 'Meer' onderaan). Hier kiest u 'Een document opladen' onder de sectie die van toepassing is.</p><p><br></p><ol><li>U vult uw persoonlijke gegevens in of de gegevens van de persoon voor wie u de documenten oplaadt.</li><li>U duidt aan waarvoor u het document wilt opladen.</li><li>U kan het document slepen of een bestand kiezen.</li><li>U bevestigt uw verzending.</li></ol><p><br></p><p>Uitleg per reden om het document in te sturen:</p><ul><li><strong>Hospitalisatie</strong>: voor alle bijkomende documenten of een medisch verslag over uw hospitalisatie.</li><li><strong>Mijn aangifte van ernstige ziekte</strong>: voor alle bijkomende documenten of een medisch verslag over uw ernstige ziekte (geen kosten).</li><li><strong>De terugbetaling van mijn kosten</strong>: voor alle bijkomende documenten of een medisch verslag over uw kosten (geen kosten zelf, een onkostennota met meer informatie kan u gewoon opladen via de snelknoppen).</li><li><strong>Mijn aansluiting</strong>: voor alle bijkomende documenten of een medisch verslag over uw aansluiting.</li><li><strong>Arbeidsongeschiktheid</strong>: voor alle bijkomende documenten of een medisch verslag over uw arbeidsongeschiktheid.</li></ul><p><br></p>",
+                "fr": "<p>Vous pouvez nous transmettre vos documents via l'application ou le portail (via votre login personnalisé ou anonymement, par exemple pour une personne tierce).</p><p><br></p><p><strong>Introduire des frais ou déclarer une hospitalisation</strong></p><p>Pour déclarer une hospitalisation ou des frais, il est préférable d'utiliser les boutons rapides sur l'écran d'accueil. Cela peut se faire en étant connecté ou de manière anonyme.</p><p><br></p><p><strong>Pour d'autres documents </strong></p><p><br></p><p>Nous avons demandé des documents supplémentaires, des attestations ou un rapport médical?</p><p>Attention, pour les frais médicaux, veuillez utiliser les fonctionnalités spécifiques.</p><p><br></p><p>Pour d'autres documents, rendez-vous sur https://app.vanbreda.be/support (dans l'application : via le bouton \"Plus\" en bas). Là, choisissez \"télécharger un document\" dans la section appropriée.</p><p><br></p><ol><li>Complétez vos données personnelles ou celles de la personne pour laquelle vous téléchargez les documents.</li><li>Sélectionnez la raison du téléchargement du document.</li><li>Vous pouvez glisser le document ou choisir un fichier.</li><li>Confirmez votre envoi.</li></ol><p><br></p><p>Explication par raison du téléchargement du document:</p><ul><li><strong>Hospitalisation</strong> : pour tous les documents supplémentaires ou un rapport médical concernant votre hospitalisation.</li><li><strong>Ma déclaration de maladie grave</strong> : pour tous les documents supplémentaires ou un rapport médical concernant votre maladie grave (pas pour les frais).</li><li><strong>Le remboursement de mes frais :</strong> pour tous les documents supplémentaires ou un rapport médical concernant vos frais (Pas les frais mêmes. Pour une note de frais qui reprend plus d'informations, utilisez la fonctionnalité 'introduire des frais').</li><li><strong>Mon affiliation</strong> : pour tous les documents supplémentaires ou un rapport médical concernant votre affiliation.</li><li><strong>Incapacité de travail</strong> : pour tous les documents supplémentaires ou un rapport médical concernant votre incapacité de travail.</li></ul><p><br></p>",
+                "en": "<p>You can send your documents to us via the app or the portal (through your personal login or anonymously via app.vanbreda.be).</p><p><br></p><p><strong>Submit medical expenses or declare a hospitalisation </strong></p><p><br></p><p>To submit a hospitalization declaration or expenses, it's best to use the quick-access buttons on the home screen. This can be done either while logged in or anonymously.</p><p><br></p><p><strong>Submit other documents </strong></p><p><br></p><p><strong>Have we requested additional documents, certificates, or a medical report?</strong></p><p>For other documents, go to https://app.vanbreda.be/support (in the app: via the \"More\" button at the bottom). There, choose \"upload a document\" under the relevant section.</p><p><br></p><ol><li>Fill in your personal details or the details of the person for whom you are uploading the documents.</li><li>Select the purpose for uploading the document.</li><li>You can drag and drop the document or choose a file.</li><li>Finally, confirm your submission.</li></ol><p><br></p><p>Explanation per reason for submission of the document:</p><ul><li><strong>Hospitalisation</strong>: for all additional documents or a medical report related to your hospitalisation.</li><li><strong>My declaration of serious illness</strong>: for all additional documents or a medical report related to your serious illness (not for costs).</li><li><strong>Reimbursement of my expenses</strong>: for all additional documents or a medical report related to your expenses (Not the expenses themselves). For an expense note or invoice that includes more details, use the 'submit expenses' feature.</li><li><strong>My affiliation</strong>: for all additional documents or a medical report related to your affiliation.</li><li><strong>Work incapacity</strong>: for all additional documents or a medical report related to your work incapacity.</li></ul>"
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-45d09222-4c59-4f86-a869-4a32caecff9c",
+            "parent_id": "folder-0cc018f7-11e6-4ad1-9ee1-e9a5c43f2941",
+            "display_code": "6.2.1",
+            "name": "Kosten indienen",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-c2d5d465-f3e9-4707-ad49-01d3a751db8d",
+            "parent_id": "folder-0a315a2c-b432-4753-a82e-3373435a8fb9",
+            "display_code": "6.1",
+            "name": "Aanmelden",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-4c319c93-0f43-4f11-942d-97c454e74089",
+            "parent_id": "folder-c2d5d465-f3e9-4707-ad49-01d3a751db8d",
+            "display_code": "6.1.1",
+            "name": "Registratiecode",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-f4c39e3c-9001-41f8-a117-3a717334a9a4",
+            "parent_id": null,
+            "display_code": "5",
+            "name": "Ernstige ziekte",
+            "description": null,
+            "display_order": 4,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "folder-76e4d656-9d50-40dc-b5e2-b5c8861f51a0",
+            "parent_id": "folder-f4c39e3c-9001-41f8-a117-3a717334a9a4",
+            "display_code": "5.1",
+            "name": "Algemeen",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-c54be05b-2796-4cc8-b4d7-dd307b0baf18",
+            "parent_id": "folder-76e4d656-9d50-40dc-b5e2-b5c8861f51a0",
+            "display_code": "5.1.1",
+            "name": "Aangifte ernstige ziekte",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": "4.2.1",
+            "backend_template": null,
+            "templates": {
+                "nl": "<p><strong>Hoe kan u een ernstige ziekte aangeven? </strong></p><p><br></p><p>U doet aangifte van de ernstige ziekte en bezorgt ons een medisch verslag, opgesteld door de behandelende arts.</p><p><br></p><p>Daarop moet minstens de bevestiging van de aandoening of de exacte diagnose vermeld staan, naast de behandelingen die reeds gevolgd werden of die gepland zijn.</p><p><br></p><p>Onze adviserende arts beoordeelt het dossier. We houden u steeds op de hoogte van het verdere verloop.</p><p><br></p><p>We hebben geen formulier dat uw arts moet invullen. Een medisch attest of verslag is voldoende.</p><p><br></p><p>U bezorgt ons de documenten via</p><ul><li>app.vanbreda.be/support</li><li>ernstige ziekte - ernstige ziekte melden</li><li>Hier vult u uw gegevens in, u duidt zelf aan over welke ziekte het gaat en de datum van de eerste symptomen.</li><li>Daarna kan u het medisch verslag toevoegen als bijlage door uw bestanden te slepen of te kiezen.</li></ul><p><br></p><p><strong>Komt mijn aandoening in aanmerking? </strong></p><p><br></p><p>Of uw aandoening in aanmerking komt voor een dossier ernstige ziekte hangt af van uw polis. Dit is een limitatieve lijst in de polisvoorwaarden.</p><p><br></p><p>Als u niet weet of uw aandoening gedekt is, kan u</p><p><br></p><ul><li>ofwel de polisvoorwaarden aanvragen via uw app of via het portaal app.vanbreda.be/support - dekking en premies - polisvoorwaarden opvragen</li><li>ofwel het digitaal formulier ernstige ziekte al invullen zonder een verslag toe te voegen. Het medisch team zal dan op basis van de gegevens uw polisvoorwaarden nakijken en u op de hoogte houden. Opgelet, er zal dan in een tweede stap toch een verslag worden gevraagd. Als u dat al heeft kan u dat best ineens mee opsturen.</li></ul><p><br></p><p><strong>Ik heb verschillende aandoeningen die gedekt zijn als ernstige ziekte </strong></p><p><br></p><p>Per aandoening bezorgt u ons een aparte digitale aangifte samen met de bijhorende verslagen.</p><p><br></p><p><strong>Wat is er gedekt? </strong></p><p><br></p><p>Onder het dossier kunnen de ambulante kosten in rechtstreeks verband met de ernstige ziekte terugbetaald worden volgens de polisvoorwaarden. Dit zonder dat er sprake is van een hospitalisatie. Hiervoor kiest u de waarborg ernstige ziekte wanneer u kosten opstuurt.</p><p><br></p><p><strong>Hoeveel jaar terug kan ik mijn kosten indienen</strong>?</p><p><br></p><p>Het dossier kan pas starten vanaf de diagnose van uw aandoening of vanaf de start van uw aansluiting.</p><p><br></p><p>Sowieso kunnen we kosten behandelen tot maximaal 3 jaar terug. Dan is de wettelijke indieningstermijn verstreken. Kosten ouder dan 3 jaar terug kunnen we niet meer behandelen.</p><p><br></p><p><strong>Wat moet ik doen voor een opname in het kader van mijn ernstige ziekte? </strong></p><p><br></p><p>Geef uw (dag)opnames zeker nog apart door via de aangifte hospitalisatie in de app of op het portaal.</p>",
+                "fr": "<p><strong>Comment déclarer une maladie grave ?</strong></p><p><br></p><p>Vous déclarez la maladie grave et vous nous transmettez un rapport médical rédigé par le médecin traitant ou le spécialiste.</p><p><br></p><p>Ce rapport doit au minimum contenir la confirmation de l'affection ou le diagnostic exact, ainsi que les traitements déjà suivis ou prévus.</p><p><br></p><p>Notre médecin-conseil évaluera le dossier. Nous vous tiendrons au courant par écrit de la suite donnée.</p><p><br></p><p>Il n'existe pas de formulaire spécifique à faire remplir par votre médecin. Un certificat ou rapport médical suffit.</p><p><br></p><p>Vous nous transmettez les documents via :</p><p><br></p><ul><li>app.vanbreda.be/support</li><li>rubrique « maladie grave - signaler une maladie grave »</li><li>Vous y complétez vos données, indiquez la maladie concernée et la date des premiers symptômes.</li><li>Ensuite, vous pouvez ajouter le rapport médical en pièce jointe en glissant ou sélectionnant vos fichiers.</li></ul><p><br></p><p><strong>Ma maladie est-elle couverte ?</strong></p><p><br></p><p>La couverture de votre affection dépend de votre police d'assurance. Il s'agit d'une liste limitative reprise dans les conditions générales.</p><p><br></p><p>Si vous ne savez pas si votre maladie est couverte, vous pouvez :</p><p><br></p><ul><li>soit demander les conditions de votre police via l'app ou le portail : app.vanbreda.be/support - couverture et primes - demander les conditions de votre police</li></ul><p><br></p><ul><li>soit remplir le formulaire digital « maladie grave » sans ajouter de rapport. L'équipe médicale vérifiera alors vos conditions de police sur base des données fournies et vous tiendra au courant de la couverture possible. Attention : un rapport sera tout de même demandé dans un second temps. Si vous l'avez déjà, il est préférable de l'envoyer directement.</li></ul><p><br></p><p><strong>Vous avez plusieurs affections reconnues comme maladie grave</strong></p><p><br></p><p>Pour chaque affection, vous devez introduire une déclaration digitale distincte avec les rapports médicaux correspondants.</p><p><br></p><p><strong>Qu'est-ce qui est couvert ?</strong></p><p><br></p><p>Les frais ambulatoires directement liés à la maladie grave peuvent être remboursés selon les conditions de la police, même sans hospitalisation. Pour cela, sélectionnez la garantie « maladie grave » lors de l'envoi de vos frais.</p><p><br></p><p><strong>Combien d'années en arrière puis-je introduire mes frais ?</strong></p><p><br></p><p>Le dossier peut commencer à partir du diagnostic ou de la date du début de votre affiliation.</p><p>En tout cas, nous pouvons traiter les frais jusqu'à 3 ans en arrière maximum. Passé ce délai légal, les frais ne peuvent plus être pris en compte.</p><p><br></p><p><strong>Que dois-je faire en cas d'hospitalisation liée à ma maladie grave ?</strong></p><p><br></p><p>Veillez à déclarer vos hospitalisations (y compris les hospitalisations de jour) séparément via la déclaration d'hospitalisation dans l'application ou sur le portail.</p>",
+                "en": "<p><strong>How can you report a serious illness?</strong></p><p><br></p><p>You report the serious illness and provide us with a medical report by the treating physician.</p><p><br></p><p>This report must at least include confirmation of the condition or the exact diagnosis, as well as the treatments already received or planned.</p><p><br></p><p>Our consulting physician will assess the file. We will keep you informed in writing about the next steps.</p><p><br></p><p>There is no specific form your doctor needs to fill out. A medical certificate or report is sufficient.</p><p><br></p><p>You can send us the documents via:</p><p><br></p><ul><li>app.vanbreda.be/support</li><li>section \"serious illness - report a serious illness\"</li><li>There, you fill in your details, indicate the illness and the date of the first symptoms.</li><li>Then you can add the medical report as an attachment by dragging or selecting your files.</li></ul><p><br></p><p><strong>Is my condition eligible?</strong></p><p><br></p><p>Whether your condition qualifies for a serious illness file depends on your insurance policy. There is a limited list defined in the policy terms.</p><p><br></p><p>If you are unsure whether your condition is covered, you can either:</p><p><br></p><ul><li>request the policy terms via the app or portal: app.vanbreda.be/support - cover and premiums - ask for your policy conditions</li></ul><p><br></p><ul><li>or fill in the digital serious illness form without attaching a report. The medical team will then check your policy terms based on the provided data and keep you informed. Note: a medical report will still be required later. If you already have it, it's best to send it right away.</li></ul><p><br></p><p><strong>I have several conditions that are covered as serious illnesses</strong></p><p><br></p><p>You must submit a separate digital declaration for each condition, along with the corresponding medical reports.</p><p><br></p><p><strong>What is covered?</strong></p><p><br></p><p>Outpatient costs directly related to the serious illness can be reimbursed according to the terms and conditions of the insurance, even without hospitalization. For this, select the \"serious illness\" coverage when submitting your expenses.</p><p><br></p><p><strong>How far back can I submit my expenses?</strong></p><p><br></p><p>The file can only start from the diagnosis of your condition or from the start of your affiliation.</p><p>In any case, we can process expenses up to a maximum of 3 years back. After that, the legal submission period has expired, and older expenses can no longer be processed.</p><p><br></p><p><strong>What should I do in case of a hospitalization related to my serious illness?</strong></p><p><br></p><p>Make sure to report your (day) hospitalizations separately via the hospitalization declaration in the app or on the portal.</p>"
+            },
+            "strategy": {
+                "ui": true,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-0b039916-c16c-44cb-8842-377ab64db4e5",
+            "parent_id": "folder-a2305353-fa3d-4d4d-a643-2d912a293a0c",
+            "display_code": "1.1",
+            "name": "Verzekerde",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-88e229ec-3590-4c97-9080-6797dd923eaa",
+            "parent_id": "folder-0b039916-c16c-44cb-8842-377ab64db4e5",
+            "display_code": "1.1.1",
+            "name": "Aansluiten",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-b4b0311a-21aa-42ee-83fa-77e7ae8c43e5",
+            "parent_id": "folder-0b039916-c16c-44cb-8842-377ab64db4e5",
+            "display_code": "1.1.2",
+            "name": "Stopzetten",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-24231f2d-b28d-4905-9fdf-63fe46d218a3",
+            "parent_id": "folder-0b039916-c16c-44cb-8842-377ab64db4e5",
+            "display_code": "1.1.3",
+            "name": "Huidige aansluitingen (attest)",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-16692e9b-8496-42fe-a48f-409e2633a571",
+            "parent_id": "folder-0b039916-c16c-44cb-8842-377ab64db4e5",
+            "display_code": "1.1.4",
+            "name": "Attest buitenland",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-94c7b12a-3210-4a60-b22d-14db948ca35c",
+            "parent_id": "folder-0b039916-c16c-44cb-8842-377ab64db4e5",
+            "display_code": "1.1.5",
+            "name": "Volmachten en bewindvoering",
+            "description": null,
+            "display_order": 4,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-39033b54-1a3d-45eb-8a6e-589571b53bd2",
+            "parent_id": "folder-0b039916-c16c-44cb-8842-377ab64db4e5",
+            "display_code": "1.1.6",
+            "name": "Wijzigen van werkgever",
+            "description": null,
+            "display_order": 5,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-bead2618-9203-4fe8-a14d-316f32c244c9",
+            "parent_id": "folder-a2305353-fa3d-4d4d-a643-2d912a293a0c",
+            "display_code": "1.2",
+            "name": "Polis",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-ebbde290-8a2f-42b2-8050-6c9b3d313ac2",
+            "parent_id": "folder-bead2618-9203-4fe8-a14d-316f32c244c9",
+            "display_code": "1.2.1",
+            "name": "Wijzigen formule",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-6f93afb2-cd2b-46fb-ab56-b6ccb2f3c17e",
+            "parent_id": "folder-bead2618-9203-4fe8-a14d-316f32c244c9",
+            "display_code": "1.2.2",
+            "name": "Aanvraag individuele verderzetting",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-a79d787e-a9b7-4dcd-9ab6-4023d5e7e057",
+            "parent_id": "folder-bead2618-9203-4fe8-a14d-316f32c244c9",
+            "display_code": "1.2.3",
+            "name": "Fiscale fiche",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-df344f55-40df-419a-9375-f1ca9004c2de",
+            "parent_id": "folder-bead2618-9203-4fe8-a14d-316f32c244c9",
+            "display_code": "1.2.4",
+            "name": "Wachttijden",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-44fe872d-8fd9-4782-938c-69a992f195d5",
+            "parent_id": "folder-a2305353-fa3d-4d4d-a643-2d912a293a0c",
+            "display_code": "1.3",
+            "name": "Premie",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-7d683290-8df1-4b5a-9ac2-dcfd23960872",
+            "parent_id": "folder-44fe872d-8fd9-4782-938c-69a992f195d5",
+            "display_code": "1.3.1",
+            "name": "Premiebericht",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-e3718c29-8933-4bc2-85b9-25f5a89db46d",
+            "parent_id": "folder-44fe872d-8fd9-4782-938c-69a992f195d5",
+            "display_code": "1.3.2",
+            "name": "Domiciliëring",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-79076e99-1f91-4fb8-9f50-b3c7029c30dc",
+            "parent_id": "folder-44fe872d-8fd9-4782-938c-69a992f195d5",
+            "display_code": "1.3.3",
+            "name": "Openstaand bedrag",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-a7245801-6af8-44b8-b98e-86929b42ddd4",
+            "parent_id": "folder-44fe872d-8fd9-4782-938c-69a992f195d5",
+            "display_code": "1.3.4",
+            "name": "Huidige premie",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-47e52660-9792-4a07-a64a-fc609dd278b3",
+            "parent_id": "folder-44fe872d-8fd9-4782-938c-69a992f195d5",
+            "display_code": "1.3.5",
+            "name": "Premie wijzigen",
+            "description": null,
+            "display_order": 4,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-2df553ef-dd75-4e45-9cfc-3400a5b84e22",
+            "parent_id": "folder-a2305353-fa3d-4d4d-a643-2d912a293a0c",
+            "display_code": "1.4",
+            "name": "Gegevens wijzigen",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-1f24798d-e5c0-45da-9cab-9f6fa13b4ffe",
+            "parent_id": "folder-2df553ef-dd75-4e45-9cfc-3400a5b84e22",
+            "display_code": "1.4.1",
+            "name": "Persoonsgegevens",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-a0688eeb-4b23-4dfb-8426-2963e8ffbd74",
+            "parent_id": "folder-630a2cad-ec50-4c0d-9d40-109b1920344d",
+            "display_code": "2.1.3",
+            "name": "Status",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-1233355b-0d1d-4aa6-922c-ffa407c55d3c",
+            "parent_id": "folder-a0688eeb-4b23-4dfb-8426-2963e8ffbd74",
+            "display_code": "2.1.3.1",
+            "name": "Status opname",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-8e2ba15d-b78b-4b42-955e-48758dd0019b",
+            "parent_id": "folder-eeb42ece-ef4c-4ff0-b552-e5e5bf94ae3d",
+            "display_code": "2.3",
+            "name": "Algemeen",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-83a30b28-f0b2-41af-822a-40c41a3e5f46",
+            "parent_id": "folder-8e2ba15d-b78b-4b42-955e-48758dd0019b",
+            "display_code": "2.3.1",
+            "name": "Algemene informatie",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-01925377-6208-49c8-a7d3-1af2c6d73400",
+            "parent_id": "folder-9c8eebca-d622-4797-95ba-4f2b55a419e5",
+            "display_code": "3.1.4",
+            "name": "Polisvoorwaarden basis",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-5b4d9102-f46d-4e63-bf89-a45f78c0e7d7",
+            "parent_id": "folder-9c8eebca-d622-4797-95ba-4f2b55a419e5",
+            "display_code": "3.1.5",
+            "name": "Specifieke voorwaarden",
+            "description": null,
+            "display_order": 4,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-a242a76b-d12d-4304-9b73-854c6e1d8791",
+            "parent_id": "folder-27ed83fc-9372-4d6a-803a-adcc2fd66221",
+            "display_code": "3.2",
+            "name": "Ambulant",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-d29a3a58-aa89-4a60-82d4-600a49984715",
+            "parent_id": "folder-a242a76b-d12d-4304-9b73-854c6e1d8791",
+            "display_code": "3.2.1",
+            "name": "Polisvoorwaarden",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-dbd03199-1a2d-4e72-9a5a-93fbb48c14d2",
+            "parent_id": "folder-a242a76b-d12d-4304-9b73-854c6e1d8791",
+            "display_code": "3.2.2",
+            "name": "Polisvoorwaarden basis",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-713e2b08-2b9a-43cc-bb6c-f9b83f62c0e9",
+            "parent_id": "folder-a242a76b-d12d-4304-9b73-854c6e1d8791",
+            "display_code": "3.2.3",
+            "name": "Specifieke voorwaarden",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-160bed56-624b-4a26-a652-6e3e0fdee036",
+            "parent_id": "folder-27ed83fc-9372-4d6a-803a-adcc2fd66221",
+            "display_code": "3.3",
+            "name": "Ernstige ziekte",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-62a8f52b-5e4e-4126-9d04-1769a1e33f60",
+            "parent_id": "folder-160bed56-624b-4a26-a652-6e3e0fdee036",
+            "display_code": "3.3.1",
+            "name": "Polisvoorwaarden",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-01f44616-fcfc-41c1-add4-962f9fb82203",
+            "parent_id": "folder-160bed56-624b-4a26-a652-6e3e0fdee036",
+            "display_code": "3.3.2",
+            "name": "Polisvoorwaarden basis",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-9550b819-ced2-4eb4-ac53-005e213a16cf",
+            "parent_id": "folder-160bed56-624b-4a26-a652-6e3e0fdee036",
+            "display_code": "3.3.3",
+            "name": "Specifieke voorwaarden",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-645bf80d-e8ef-4a93-b798-2ef6db7abad1",
+            "parent_id": "folder-27ed83fc-9372-4d6a-803a-adcc2fd66221",
+            "display_code": "3.4",
+            "name": "Algemeen",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-9b3cf719-bda1-4d5d-90ae-163b520eb9e2",
+            "parent_id": "folder-645bf80d-e8ef-4a93-b798-2ef6db7abad1",
+            "display_code": "3.4.1",
+            "name": "Verzekeringen combineren",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-0928eea1-1d88-41f7-b488-a9e4f5adf470",
+            "parent_id": null,
+            "display_code": "4",
+            "name": "Gewaarborgd inkomen",
+            "description": null,
+            "display_order": 5,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "folder-8e11dc85-8ac6-4651-a406-4ddc59a8c469",
+            "parent_id": "folder-0928eea1-1d88-41f7-b488-a9e4f5adf470",
+            "display_code": "4.1",
+            "name": "Aangifte",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-d68629b6-f079-4336-a0b2-a1b22246c44b",
+            "parent_id": "folder-8e11dc85-8ac6-4651-a406-4ddc59a8c469",
+            "display_code": "4.1.1",
+            "name": "Algemeen",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-ba180a64-056c-4622-8a1d-cb48f393a4d5",
+            "parent_id": "folder-0928eea1-1d88-41f7-b488-a9e4f5adf470",
+            "display_code": "4.2",
+            "name": "Uitkeringen",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-8be2aa1d-88bf-4616-8776-92896d91fb86",
+            "parent_id": "folder-ba180a64-056c-4622-8a1d-cb48f393a4d5",
+            "display_code": "4.2.1",
+            "name": "Vraag over uitkeringen",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-07ca173f-d422-48e8-8bd3-0440bab15615",
+            "parent_id": "folder-0928eea1-1d88-41f7-b488-a9e4f5adf470",
+            "display_code": "4.3",
+            "name": "Lopend dossier",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-dc38b0c6-84ee-47cc-b811-8ec9f9ad4a3a",
+            "parent_id": "folder-07ca173f-d422-48e8-8bd3-0440bab15615",
+            "display_code": "4.3.1",
+            "name": "Progressieve werkhervatting",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-60d707e3-f579-42e8-81be-045b37d1c3fc",
+            "parent_id": "folder-07ca173f-d422-48e8-8bd3-0440bab15615",
+            "display_code": "4.3.2",
+            "name": "Stopzetting",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-9fad4370-da6d-4a19-8c8b-7f0b3331cae2",
+            "parent_id": "folder-0928eea1-1d88-41f7-b488-a9e4f5adf470",
+            "display_code": "4.4",
+            "name": "Polisvoorwaarden",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-e993fe8a-fc6f-420d-b9cf-60f870284d8a",
+            "parent_id": "folder-9fad4370-da6d-4a19-8c8b-7f0b3331cae2",
+            "display_code": "4.4.1",
+            "name": "Algemene informatie",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-bdd0a1b1-0230-4cea-9e45-2fb94b7db79e",
+            "parent_id": "folder-76e4d656-9d50-40dc-b5e2-b5c8861f51a0",
+            "display_code": "5.1.2",
+            "name": "Gegevens aangifte",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-4f1238dd-359c-4c3f-a73b-3b4e46d1b295",
+            "parent_id": "folder-c2d5d465-f3e9-4707-ad49-01d3a751db8d",
+            "display_code": "6.1.2",
+            "name": "Probleem met inloggen",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-78ce1bef-cdd8-479b-86e3-bff732fcd8fe",
+            "parent_id": "folder-0cc018f7-11e6-4ad1-9ee1-e9a5c43f2941",
+            "display_code": "6.2.3",
+            "name": "Manier van communiceren",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-fec22494-6892-45d2-92e0-dea51169b8a2",
+            "parent_id": "folder-0a315a2c-b432-4753-a82e-3373435a8fb9",
+            "display_code": "6.3",
+            "name": "App beheer",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-ac2f4be7-22e5-4bb9-9b91-5f5f79ef4e38",
+            "parent_id": "folder-fec22494-6892-45d2-92e0-dea51169b8a2",
+            "display_code": "6.3.1",
+            "name": "Taal",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-e95ddad0-5ba5-4d1b-beb1-96d1908490a5",
+            "parent_id": "folder-fec22494-6892-45d2-92e0-dea51169b8a2",
+            "display_code": "6.3.2",
+            "name": "Meerdere accounts beheren",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-0fe52dc0-c84b-4758-9956-ec96b194e349",
+            "parent_id": "folder-0a315a2c-b432-4753-a82e-3373435a8fb9",
+            "display_code": "6.4",
+            "name": "Probleem",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-358b024e-ba61-4186-a338-bda3a7fc7e4b",
+            "parent_id": "folder-0fe52dc0-c84b-4758-9956-ec96b194e349",
+            "display_code": "6.4.1",
+            "name": "Aangifte",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-5e80d698-86b9-47b0-9b3a-322d8c929dfb",
+            "parent_id": "folder-0fe52dc0-c84b-4758-9956-ec96b194e349",
+            "display_code": "6.4.2",
+            "name": "Verzekerden",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-89caa96e-b238-42de-b133-e60575555078",
+            "parent_id": "folder-0fe52dc0-c84b-4758-9956-ec96b194e349",
+            "display_code": "6.4.3",
+            "name": "Kaarten",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-7a5a9f72-ebad-4643-bf3e-353562482a88",
+            "parent_id": "folder-0fe52dc0-c84b-4758-9956-ec96b194e349",
+            "display_code": "6.4.4",
+            "name": "Polisvoorwaarden",
+            "description": null,
+            "display_order": 3,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-5153f1bf-2a9b-4045-a1b3-57a25f20aec0",
+            "parent_id": "folder-0fe52dc0-c84b-4758-9956-ec96b194e349",
+            "display_code": "6.4.5",
+            "name": "Ernstige ziekte",
+            "description": null,
+            "display_order": 4,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-970a5bc1-8570-40be-b85e-fa6e1de748b0",
+            "parent_id": "folder-0fe52dc0-c84b-4758-9956-ec96b194e349",
+            "display_code": "6.4.6",
+            "name": "Overige problemen",
+            "description": null,
+            "display_order": 5,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-ffebc7c0-1586-411a-82f0-4c7798560405",
+            "parent_id": null,
+            "display_code": "7",
+            "name": "Kosten en afrekeningen",
+            "description": null,
+            "display_order": 6,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "folder-922e4d08-e0f6-4cda-878f-b9aba620d3ba",
+            "parent_id": "folder-ffebc7c0-1586-411a-82f0-4c7798560405",
+            "display_code": "7.1",
+            "name": "Kosten",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-4daa4e8c-8d38-4bfc-aef9-ab4bde2a65c6",
+            "parent_id": "folder-922e4d08-e0f6-4cda-878f-b9aba620d3ba",
+            "display_code": "7.1.1",
+            "name": "Indienen",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-2a8e2ffe-be48-4e7d-92b5-df1b650589c5",
+            "parent_id": "folder-922e4d08-e0f6-4cda-878f-b9aba620d3ba",
+            "display_code": "7.1.2",
+            "name": "Probleem",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-8fccc9ae-1c0f-4256-a45c-399592154dae",
+            "parent_id": "folder-ffebc7c0-1586-411a-82f0-4c7798560405",
+            "display_code": "7.2",
+            "name": "Afrekeningen",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-9765ffea-e317-402a-ae8e-9ac472fba914",
+            "parent_id": "folder-8fccc9ae-1c0f-4256-a45c-399592154dae",
+            "display_code": "7.2.1",
+            "name": "Weigering",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-2072edc2-a78b-4ee7-b245-46e0a9f6a8fc",
+            "parent_id": "folder-8fccc9ae-1c0f-4256-a45c-399592154dae",
+            "display_code": "7.2.2",
+            "name": "Overzicht",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-df4dff09-4dea-4188-845c-c00bce671591",
+            "parent_id": "folder-8fccc9ae-1c0f-4256-a45c-399592154dae",
+            "display_code": "7.2.3",
+            "name": "Klacht",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-32f76a6d-4011-4c12-88a7-941da26223b0",
+            "parent_id": null,
+            "display_code": "8",
+            "name": "Support",
+            "description": null,
+            "display_order": 7,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "folder-bbb92634-57e6-4626-af2e-da6b5f20ff41",
+            "parent_id": "folder-32f76a6d-4011-4c12-88a7-941da26223b0",
+            "display_code": "8.1",
+            "name": "Bereikbaarheid",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-66d613e3-64e1-438d-9167-b9d1f8f0af9f",
+            "parent_id": "folder-bbb92634-57e6-4626-af2e-da6b5f20ff41",
+            "display_code": "8.1.1",
+            "name": "Telefonie",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "intent-010ff3c9-6bad-40a3-a7ee-eb824605ea96",
+            "parent_id": "folder-bbb92634-57e6-4626-af2e-da6b5f20ff41",
+            "display_code": "8.1.2",
+            "name": "Mailverkeer",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-4c0ae7ec-17b3-4816-b3c3-296889a32775",
+            "parent_id": "folder-32f76a6d-4011-4c12-88a7-941da26223b0",
+            "display_code": "8.2",
+            "name": "Verwerkingstermijn",
+            "description": null,
+            "display_order": 1,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-b76f9f0c-3821-41a0-acf7-74339ff7c955",
+            "parent_id": "folder-4c0ae7ec-17b3-4816-b3c3-296889a32775",
+            "display_code": "8.2.1",
+            "name": "Duur verwerkingstermijn",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        },
+        {
+            "id": "folder-c5a7a8d5-7e8f-4247-b5c2-34a814b3b09f",
+            "parent_id": "folder-32f76a6d-4011-4c12-88a7-941da26223b0",
+            "display_code": "8.3",
+            "name": "Opvolging",
+            "description": null,
+            "display_order": 2,
+            "tags": [],
+            "keywords": [],
+            "node_type": "folder"
+        },
+        {
+            "id": "intent-47d00d01-5577-4150-b930-b57af8083a81",
+            "parent_id": "folder-c5a7a8d5-7e8f-4247-b5c2-34a814b3b09f",
+            "display_code": "8.3.1",
+            "name": "Dossier",
+            "description": null,
+            "display_order": 0,
+            "tags": [],
+            "keywords": [],
+            "node_type": "category",
+            "model_category_id": null,
+            "backend_template": null,
+            "templates": {
+                "nl": "",
+                "fr": "",
+                "en": ""
+            },
+            "strategy": {
+                "ui": false,
+                "queue": false,
+                "auto": false
+            },
+            "example_questions": [],
+            "response_source": null
+        }
+    ],
+    "_rid": "AkRNAIaJYT4RAAAAAAAAAA==",
+    "_self": "dbs/AkRNAA==/colls/AkRNAIaJYT4=/docs/AkRNAIaJYT4RAAAAAAAAAA==/",
+    "_etag": "\"4400f48f-0000-0c00-0000-6a1de7ea0000\"",
+    "_attachments": "attachments/",
+    "_ts": 1780344810
+}
